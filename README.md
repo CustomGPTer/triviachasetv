@@ -11,13 +11,13 @@
 
 ## About Trivia Chase TV
 
-Trivia Chase TV puts the whole Trivia Chase board on your Android TV. Up to six people roll, move and answer from their own phones by scanning the code on the TV: no app to install, iPhones too. It has 36,000 offline questions in six categories, five ways to play, computer players to fill the empty seats and a record for every player. It works with the TV remote and game controllers too, with no adverts, no account and no tracking.
+Trivia Chase TV puts the whole Trivia Chase board on your Android TV. Up to six people roll, move and answer from their own phones by scanning the code on the TV: no app to install, iPhones too. It has 35,968 offline questions in six categories, five ways to play, computer players to fill the empty seats and a record for every player. It works with the TV remote and game controllers too, with no adverts, no account and no tracking.
 
 ### The board, made for the TV
 
-- **Everyone on one board:** Every player's piece, the rolling die, the question, the answer and each player's wedges, big enough to read from the sofa.
-- **36,000 questions:** Geography, Entertainment, History, Art & Literature, Science & Nature, and Sports & Leisure, all built in.
-- **Up to six players:** Play as people or as teams. Computer players fill the empty seats, at three levels, so one person can have a full game.
+- **Everyone on one board:** Every player's piece with their own picture on it, the rolling die, the question, the answer and each player's wedges, big enough to read from the sofa.
+- **35,968 questions:** Geography, Entertainment, History, Art & Literature, Science & Nature, and Sports & Leisure, all built in.
+- **Up to six players:** Play as people or as teams. Computer players fill the empty seats, at three levels, each with a best and a worst subject.
 - **Join or leave any time:** Someone new takes over from a computer player. If someone leaves, a computer player plays on until they're back.
 
 ### Five ways to play
@@ -31,13 +31,13 @@ Trivia Chase TV puts the whole Trivia Chase board on your Android TV. Up to six 
 ### Phones, remote or controller
 
 - **Nothing to install:** The controller opens in the phone's browser, on Android and iPhone, and fits on one screen with no scrolling.
-- **Tap or shake to roll:** Then choose your square with the direction pad or a swipe touchpad. Android phones buzz on your turn, on wedges and on wins.
+- **Tap or flick to roll:** Then choose your square with the direction pad or a swipe touchpad. Android phones buzz on your turn, on wedges and on wins.
 - **Back where you were:** A locked phone or a lost signal puts you straight back in your seat. The pause screen shows the code again for anyone else.
 - **No phone needed:** Every screen and game works with the TV remote and with Bluetooth game controllers.
 
 ### Set it up your way
 
-- **Pick, type or say it:** Multiple choice, typed answers that forgive small spelling slips, or spoken answers with the next player as judge.
+- **Pick, type or say it:** Multiple choice, typed answers marked like a fair quizmaster, or spoken answers with the next player as judge.
 - **Easy, Medium, Hard or Mixed:** Set the questions to suit the room, with a time limit or without.
 - **Carry on later:** Games are saved as you play, so you can finish another day.
 
